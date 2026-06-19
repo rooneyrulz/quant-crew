@@ -9,6 +9,6 @@ dependencies = [
     "litellm==1.80.0",
     "pydantic==2.12.4",
     "pydantic-settings==2.11.0",
-    "python-dotenv==1.2.1",
+    "python-dotenv==1.2.2",
     "tavily-python==0.7.13",
 ]
